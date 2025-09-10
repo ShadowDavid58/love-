@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Te Amo 💕</title>
+    <link rel="stylesheet" href="love_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Fondo con corazones animados -->
+        <div class="hearts-background">
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+            <div class="heart"></div>
+        </div>
+
+        <!-- Sección principal -->
+        <div class="main-content">
+            <div class="love-letter">
+                <h1 class="title">💕 Mi Corazón Te Habla 💕</h1>
+                
+                <!-- Imagen romántica inicial -->
+                <div class="image-container main-image">
+                    <img src="https://gcdn.emol.cl/humor/files/2019/02/memes-romance-4.jpg" alt="Meme romántico" class="meme-image">
+                    <p class="image-caption">💕 Este soy yo pensando en ti 💕</p>
+                </div>
+                
+                <p class="message">
+                    Desde que te conocí, mi mundo cambió por completo. 
+                    Cada día contigo es una nueva aventura, cada sonrisa tuya 
+                    ilumina mi día y cada momento a tu lado es un regalo.
+                </p>
+                <p class="question">
+                    ¿Quieres ser mi novia y hacer realidad todos mis sueños?
+                </p>
+            </div>
+
+            <!-- Botones de respuesta -->
+            <div class="response-buttons">
+                <button class="btn yes-btn" onclick="showYesResponse()">
+                    💖 ¡SÍ! 💖
+                </button>
+                <button class="btn no-btn" onclick="showNoResponse()">
+                    😢 No
+                </button>
+            </div>
+
+            <!-- Respuesta positiva -->
+            <div class="response yes-response" id="yesResponse">
+                <h2>🎉 ¡FELICIDADES! 🎉</h2>
+                <p>¡Eres la persona más afortunada del mundo!</p>
+                
+                <!-- Imagen de celebración -->
+                <div class="image-container celebration-image">
+                    <img src="https://th.bing.com/th/id/R.dbbc0d06dd132cf4ebb4c0678b427a31?rik=haslER6Y3cMLUg&riu=http%3a%2f%2fimages2.memedroid.com%2fimages%2fUPLOADED56%2f5239ddd2cfade.jpeg&ehk=oIk%2bhkgk82xUd2Ng73Z8Bi%2fcUVpV9GzTIJZ8%2bhHuoFs%3d&risl=&pid=ImgRaw&r=0" alt="Meme de celebración" class="meme-image">
+                    <p class="image-caption">🎉 ¡Así me siento ahora! 🎉</p>
+                </div>
+                
+                <div class="celebration">
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                    <div class="confetti"></div>
+                </div>
+            </div>
+
+            <!-- Primera respuesta negativa -->
+            <div class="response no-response" id="noResponse">
+                <h2>😢 ¿Estás segura?</h2>
+                <p>Por favor, piénsalo bien...</p>
+                <p>Mi corazón late solo por ti...</p>
+                
+                <!-- Imagen de súplica -->
+                <div class="image-container plea-image">
+                    <img src="https://i.pinimg.com/736x/0f/aa/0d/0faa0da7ce8ac2888c1437741c677347.jpg" alt="Meme de súplica" class="meme-image">
+                    <p class="image-caption">😢 Por favor, reconsidera... 😢</p>
+                </div>
+                
+                <div class="response-buttons">
+                    <button class="btn yes-btn" onclick="showYesResponse()">
+                        💖 ¡SÍ! 💖
+                    </button>
+                    <button class="btn no-btn" onclick="showFinalNoResponse()">
+                        😭 No, definitivamente no
+                    </button>
+                </div>
+            </div>
+
+            <!-- Respuesta final negativa -->
+            <div class="response final-no-response" id="finalNoResponse">
+                <h2>💔💔💔</h2>
+                <p>Mi corazón se rompe en mil pedazos...</p>
+                <p>Pero respeto tu decisión...</p>
+                <p>Quizás en otra vida... 💫</p>
+                
+                <!-- Imagen dramática final -->
+                <div class="image-container dramatic-image">
+                    <img src="https://ih1.redbubble.net/image.4628701819.7905/st,small,507x507-pad,600x600,f8f8f8.jpg" alt="Meme dramático" class="meme-image">
+                    <p class="image-caption">💔 Mi estado actual... 💔</p>
+                </div>
+                
+                <div class="broken-heart">
+                    <div class="heart-piece"></div>
+                    <div class="heart-piece"></div>
+                    <div class="heart-piece"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Efectos de partículas -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+    </div>
+
+    <script src="love_script.js"></script>
+</body>
+</html>

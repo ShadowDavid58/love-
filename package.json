@@ -1,0 +1,25 @@
+{
+  "name": "love-proposal-page",
+  "version": "1.0.0",
+  "description": "Una página web romántica para declarar amor",
+  "main": "love_proposal.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step required for static site'",
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "love",
+    "romantic",
+    "proposal",
+    "interactive",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Tu nombre",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
